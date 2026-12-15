@@ -1,0 +1,19 @@
+DirectoryIndex index.php index.html
+
+<IfModule mod_authz_core.c>
+    <FilesMatch "^(config\.php|config\.example\.php|install\.php|migrate_.*\.php)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "^(config\.php|config\.example\.php|install\.php|migrate_.*\.php)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^includes(/|$) - [F,L]
+    RewriteRule ^sql(/|$) - [F,L]
+</IfModule>

@@ -1,0 +1,1352 @@
+﻿
+html,
+body,
+button,
+input,
+select,
+textarea,
+.btn,
+.card,
+.admin-app-body,
+.app-shell {
+  font-family: var(--font) !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.card h2,
+.products-catalog-title,
+.admin-topbar-title,
+.admin-dash-title,
+.login-brand-line,
+.site-header-title,
+.app-sidebar-brand,
+.admin-sidebar-brand,
+.vente-pos-heading,
+.vente-pos-ticket-h {
+  font-family: var(--font-display) !important;
+  text-transform: none !important;
+  letter-spacing: -0.025em !important;
+  font-weight: 700 !important;
+}
+
+.card h2,
+.users-page .users-card h2,
+.admin-content .card h2,
+.page-toolbar-title,
+.admin-section-label,
+.admin-kpi-label,
+.admin-hist-kicker {
+  text-transform: none !important;
+  letter-spacing: -0.02em !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  color: var(--card-h2) !important;
+}
+
+body.app-shell,
+.admin-app-body,
+.wrap,
+.app-main,
+.admin-content {
+  background: var(--bg) !important;
+  color: var(--text);
+}
+
+.btn,
+button.btn,
+input[type="submit"].btn,
+a.btn {
+  font-family: var(--font) !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.btn-primary,
+.btn-gold {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover,
+.btn-gold:hover {
+  background: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  color: #fff !important;
+}
+
+.btn-success,
+.btn-vente-validate {
+  background: #16a34a !important;
+  border-color: #16a34a !important;
+  color: #fff !important;
+}
+
+.btn-success:hover {
+  background: #15803d !important;
+}
+
+.btn-secondary,
+.btn-vente-grey {
+  background: #ffffff !important;
+  border: 1px solid #dbe1ea !important;
+  color: #0f172a !important;
+}
+
+input[type="text"],
+input[type="search"],
+input[type="number"],
+input[type="tel"],
+input[type="password"],
+input[type="email"],
+select,
+textarea {
+  font-family: var(--font) !important;
+  border-radius: 10px !important;
+}
+
+.admin-sidebar {
+  background: #0b1b33 !important;
+  border-right: none !important;
+}
+
+.admin-sidebar-avatar {
+  background: linear-gradient(145deg, #3b82f6, #2563eb) !important;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.35) !important;
+  border-radius: 999px !important;
+}
+
+.admin-sidebar-nav a.is-active {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  border-radius: 10px !important;
+}
+
+.admin-topbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+}
+
+.admin-topbar-avatar {
+  background: linear-gradient(145deg, #3b82f6, #2563eb) !important;
+}
+
+.admin-app-body {
+  --admin-bg-page: #f3f5f9;
+}
+
+html[data-theme="dark"] .admin-app-body {
+  --admin-bg-page: var(--bg);
+}
+
+.login-brand-line,
+.login-brand-line--accent {
+  font-family: var(--font) !important;
+}
+
+.app-sidebar-avatar,
+.site-header-avatar {
+  font-family: var(--font) !important;
+}
+
+
+
+
+body.app-shell {
+  background: var(--bg);
+}
+
+
+
+.site-header-mark i {
+  background: #2563eb !important;
+}
+
+.site-header-mark i:nth-child(2) {
+  background: #3b82f6 !important;
+}
+
+.site-header-mark i:nth-child(3) {
+  background: #1d4ed8 !important;
+}
+
+.btn-gold {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.btn-gold:hover {
+  background: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+
+.app-sidebar {
+  background: #0b1b33 !important;
+  border-right: none !important;
+}
+
+.app-sidebar-brand {
+  color: #ffffff !important;
+  font-size: 0.95rem !important;
+  letter-spacing: -0.02em !important;
+  text-transform: none !important;
+  font-weight: 700 !important;
+}
+
+.app-sidebar-brand-wrap {
+  min-width: 0;
+  flex: 1;
+}
+
+.app-sidebar-tagline {
+  margin: 0.2rem 0 0;
+  font-size: 0.72rem;
+  color: rgba(148, 163, 184, 0.95);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.app-sidebar-nav a {
+  color: rgba(226, 232, 240, 0.78) !important;
+  border-radius: 10px !important;
+  margin: 0.15rem 0.65rem !important;
+  padding: 0.7rem 0.85rem !important;
+}
+
+.app-sidebar-nav a:hover {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #ffffff !important;
+}
+
+.app-sidebar-nav a.is-active {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.app-sidebar-profile-name,
+.app-sidebar-profile-role {
+  color: #e2e8f0 !important;
+}
+
+
+.site-header,
+.site-header.site-header--in-sidebar-layout {
+  background: #ffffff !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 1px 0 rgba(15, 23, 42, 0.02) !important;
+}
+
+.site-header-inner {
+  min-height: 4.25rem !important;
+  gap: 1rem !important;
+}
+
+.site-header-search {
+  flex: 1 1 280px;
+  max-width: 520px;
+  position: relative;
+  min-width: 0;
+}
+
+.site-header-search-icon {
+  display: none !important;
+}
+
+.site-header-search input[type="search"] {
+  width: 100%;
+  margin: 0;
+  min-height: 2.65rem;
+  padding: 0.55rem 3rem 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 0.875rem;
+  box-shadow: none;
+}
+
+.site-header-search input[type="search"]::-webkit-search-decoration,
+.site-header-search input[type="search"]::-webkit-search-cancel-button,
+.site-header-search input[type="search"]::-webkit-search-results-button,
+.site-header-search input[type="search"]::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+
+.site-header-search input[type="search"]:focus {
+  outline: none;
+  border-color: #93c5fd;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.site-header-search-hint {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #94a3b8;
+  background: #eef2f7;
+  border-radius: 6px;
+  padding: 0.15rem 0.4rem;
+  pointer-events: none;
+}
+
+.site-header-datetime {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #64748b;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+
+.site-header-datetime svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  color: #94a3b8;
+}
+
+.site-header-pv {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  min-height: 2.65rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  color: #1e40af;
+  flex: 0 0 auto;
+  max-width: 16rem;
+}
+
+.site-header-pv svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.site-header-pv-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  line-height: 1.15;
+  min-width: 0;
+}
+
+.site-header-pv-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.site-header-pv-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-header-pv-code {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #2563eb;
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 0.15rem 0.45rem;
+  flex-shrink: 0;
+}
+
+.app-sidebar-profile-pv {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #93c5fd;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.site-header-actions {
+  gap: 0.85rem !important;
+}
+
+.site-header-user-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-left: 0.85rem;
+  border-left: 1px solid #e2e8f0;
+  min-height: 2.65rem;
+}
+
+.site-header-avatar {
+  width: 2.35rem;
+  height: 2.35rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border: 1px solid #dbeafe;
+}
+
+.site-header-user-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+  line-height: 1.2;
+}
+
+.site-header-user-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.site-header-user-role {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748b;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.site-header-cta {
+  background: #16a34a !important;
+  border-radius: 999px !important;
+}
+
+.site-header-cta:hover {
+  background: #15803d !important;
+}
+
+
+.card,
+.users-page .users-card,
+.products-catalog,
+.card.products-catalog,
+.admin-content .card {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.card h2,
+.users-page .users-card h2,
+.admin-content .card h2 {
+  background: transparent !important;
+  color: #0f172a !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 0 !important;
+  padding: 0 0 0.75rem !important;
+  margin: 0 0 1rem !important;
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.03em !important;
+  text-transform: none !important;
+}
+
+.page-toolbar {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: var(--shadow) !important;
+}
+
+.data-table-wrap {
+  overflow-x: auto;
+  border-radius: 14px !important;
+  border: 1px solid var(--table-wrap-border, var(--border)) !important;
+  border-top: 1px solid var(--table-wrap-border, var(--border)) !important;
+  background: var(--table-wrap-bg, var(--panel)) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+table.data th,
+table.data td {
+  border: none !important;
+  border-bottom: 1px solid var(--table-cell-border, var(--border)) !important;
+  padding: 0.95rem 1rem !important;
+  text-align: left !important;
+  background: transparent !important;
+  color: var(--table-body-fg, var(--text)) !important;
+}
+
+table.data thead th {
+  color: var(--table-header-fg, var(--muted)) !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  background: transparent !important;
+  text-transform: none !important;
+}
+
+table.data tbody tr,
+table.data tbody tr:nth-child(odd),
+table.data tbody tr:nth-child(even) {
+  background: transparent !important;
+}
+
+table.data tbody tr:hover,
+table.data tbody tr:nth-child(odd):hover,
+table.data tbody tr:nth-child(even):hover {
+  background: var(--table-hover) !important;
+}
+
+html[data-theme="dark"] table.data tbody tr:hover,
+html[data-theme="dark"] table.data tbody tr:nth-child(odd):hover,
+html[data-theme="dark"] table.data tbody tr:nth-child(even):hover {
+  background: var(--table-hover) !important;
+}
+
+html[data-theme="dark"] .products-catalog table.products-table tbody tr:hover,
+html[data-theme="dark"] .products-catalog table.products-table tbody tr:nth-child(odd):hover,
+html[data-theme="dark"] .products-catalog table.products-table tbody tr:nth-child(even):hover {
+  background: var(--pc-soft-2, var(--primary-soft)) !important;
+}
+
+table.data tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+table.data thead th.num,
+table.data td.num {
+  text-align: right !important;
+}
+
+.products-catalog .data-table-wrap {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+}
+
+.products-catalog,
+.card.products-catalog {
+  --pc-muted: var(--muted);
+  --pc-text: var(--text);
+  --pc-line: var(--border);
+  --pc-soft: rgba(15, 23, 42, 0.05);
+  --pc-soft-2: rgba(37, 99, 235, 0.08);
+  padding: 1.25rem 1.35rem 1.35rem !important;
+}
+
+html[data-theme="dark"] .products-catalog,
+html[data-theme="dark"] .card.products-catalog {
+  --pc-soft: rgba(255, 255, 255, 0.04);
+  --pc-soft-2: var(--primary-soft);
+}
+
+.admin-app-body,
+.admin-content {
+  background: var(--admin-bg-page, #f3f5f9);
+}
+
+.admin-dash-head {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+}
+
+.admin-sidebar {
+  background: #0b1b33 !important;
+}
+
+.admin-sidebar-nav a.is-active {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.admin-topbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 900px) {
+  .site-header-datetime {
+    display: none;
+  }
+
+  .site-header-pv-label {
+    display: none;
+  }
+
+  .site-header-pv-code {
+    display: none;
+  }
+
+  .site-header-user-text {
+    display: none;
+  }
+
+  .site-header-user-card {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+
+body.page-vente.app-shell {
+  background: #f3f5f9 !important;
+  min-height: 100dvh;
+}
+
+body.page-vente.page-layout-sidebar .app-main {
+  max-width: none !important;
+  padding: 0.85rem 1rem 1.25rem !important;
+  background: #f3f5f9;
+}
+
+body.page-vente:not(.page-layout-sidebar) .wrap {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0.75rem 1rem 1.25rem;
+  box-sizing: border-box;
+}
+
+.page-vente .vente-page {
+  background: transparent !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.page-vente .vente-layout--softui,
+.page-vente .vente-shell {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+  max-width: none !important;
+}
+
+.page-vente .vente-workspace.vente-workspace--softui,
+.page-vente .vente-workspace.vente-workspace--posref.vente-workspace--softui {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  gap: 0.85rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: calc(100vh - 5.5rem);
+}
+
+
+.vente-workspace--softui .vente-pos-strip--softui {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 1rem !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04) !important;
+  padding: 0.85rem 1.15rem !important;
+  margin: 0 !important;
+}
+
+.vente-workspace--softui .vente-pos-heading {
+  margin: 0 !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.03em !important;
+  color: #0f172a !important;
+  text-transform: none !important;
+}
+
+.vente-workspace--softui .vente-pos-strip-btn--client {
+  background: #eff6ff !important;
+  color: #2563eb !important;
+  border: 1px solid #dbeafe !important;
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+.vente-workspace--softui .vente-pos-strip-btn--client:hover {
+  background: #dbeafe !important;
+}
+
+.vente-workspace--softui .vente-pos-clear-btn,
+.vente-workspace--softui .vente-pos-close-day-btn {
+  appearance: none;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #475569;
+  font-family: var(--font);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.vente-workspace--softui .vente-pos-clear-btn {
+  color: #dc2626;
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+.vente-workspace--softui .vente-pos-clear-btn:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
+.vente-workspace--softui .vente-pos-close-day-btn {
+  color: #b45309;
+  border-color: #fde68a;
+  background: #fffbeb;
+}
+
+.vente-workspace--softui .vente-pos-close-day-btn:hover {
+  background: #fef3c7;
+  border-color: #fcd34d;
+}
+
+.vente-workspace--softui .vente-pos-strip-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.vente-workspace--softui .vente-pos-menu-wrap {
+  position: relative;
+  z-index: 50;
+}
+
+.vente-workspace--softui .vente-pos-menu-btn,
+.vente-workspace--softui .vente-pos-options-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  width: auto !important;
+  min-height: 2.5rem !important;
+  height: auto !important;
+  padding: 0.45rem 0.85rem !important;
+  border-radius: 10px !important;
+  border: 1px solid #2563eb !important;
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+  font-size: 0.875rem !important;
+  font-weight: 700 !important;
+}
+
+.vente-workspace--softui .vente-pos-menu-btn:hover,
+.vente-workspace--softui .vente-pos-menu-btn[aria-expanded='true'],
+.vente-workspace--softui .vente-pos-options-btn:hover,
+.vente-workspace--softui .vente-pos-options-btn[aria-expanded='true'] {
+  background: #1d4ed8 !important;
+  border-color: #1d4ed8 !important;
+  color: #ffffff !important;
+}
+
+.vente-workspace--softui .vente-pos-options-label {
+  display: inline-block;
+  line-height: 1;
+}
+
+.vente-workspace--softui .vente-pos-menu-dots {
+  display: none !important;
+}
+
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-menu-btn,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-options-btn {
+  background: var(--primary) !important;
+  border-color: var(--primary) !important;
+  color: #ffffff !important;
+}
+
+body.page-vente .vente-page,
+body.page-vente .vente-layout--softui,
+body.page-vente .vente-shell {
+  min-height: calc(100dvh - 1.5rem);
+}
+
+@media (max-width: 640px) {
+  .vente-workspace--softui .vente-pos-strip--softui {
+    flex-wrap: wrap !important;
+  }
+
+  .vente-workspace--softui .vente-pos-strip-right {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+}
+
+.vente-workspace--softui .vente-pos-body {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 380px) !important;
+  gap: 0.85rem !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  align-items: stretch !important;
+}
+
+.vente-workspace--softui .vente-pos-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-width: 0;
+  min-height: 0;
+}
+
+.vente-workspace--softui .vente-pos-search-panel {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04) !important;
+  padding: 1rem 1.1rem 1.1rem !important;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.vente-workspace--softui .vente-pos-lbl {
+  color: #64748b !important;
+  font-size: 0.75rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  margin-bottom: 0.35rem !important;
+}
+
+.vente-workspace--softui .vente-pos-search-main,
+.vente-workspace--softui .vente-pos-input,
+.vente-workspace--softui .vente-pos-select {
+  border: 1px solid #e2e8f0 !important;
+  background: #f8fafc !important;
+  border-radius: 10px !important;
+  color: #0f172a !important;
+  box-shadow: none !important;
+  min-height: 2.55rem !important;
+}
+
+.vente-workspace--softui .vente-pos-search-main:focus,
+.vente-workspace--softui .vente-pos-input:focus,
+.vente-workspace--softui .vente-pos-select:focus {
+  outline: none !important;
+  border-color: #93c5fd !important;
+  background: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12) !important;
+}
+
+.vente-workspace--softui .vente-pos-tiles.vente-results-body.vente-results-body--grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)) !important;
+  gap: 0.75rem !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0.85rem 0 0 !important;
+  overflow: auto !important;
+  flex: 1 1 auto !important;
+  min-height: 220px !important;
+}
+
+.vente-workspace--softui .vente-tile,
+.vente-workspace--softui button.vente-tile {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03) !important;
+  padding: 0.9rem 0.85rem !important;
+  text-align: left !important;
+  color: #0f172a !important;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease !important;
+}
+
+.vente-workspace--softui .vente-tile--c0,
+.vente-workspace--softui .vente-tile--c1,
+.vente-workspace--softui .vente-tile--c2,
+.vente-workspace--softui .vente-tile--c3,
+.vente-workspace--softui .vente-tile--c4,
+.vente-workspace--softui .vente-tile--c5,
+.vente-workspace--softui .vente-tile--c6,
+.vente-workspace--softui .vente-tile--c7 {
+  background: #ffffff !important;
+  color: #0f172a !important;
+}
+
+.vente-workspace--softui .vente-tile:hover {
+  border-color: #93c5fd !important;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.1) !important;
+  transform: translateY(-1px);
+}
+
+.vente-workspace--softui .vente-tile.is-selected {
+  border-color: #2563eb !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+}
+
+.vente-workspace--softui .vente-tile.is-disabled {
+  opacity: 0.55;
+  filter: grayscale(0.2);
+}
+
+.vente-workspace--softui .vente-tile-name {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+  font-size: 0.875rem !important;
+}
+
+.vente-workspace--softui .vente-tile-meta,
+.vente-workspace--softui .vente-tile-code {
+  color: #64748b !important;
+}
+
+.vente-workspace--softui .vente-tile-foot {
+  color: #16a34a !important;
+  font-weight: 700 !important;
+  border-top: 1px solid rgba(15, 23, 42, 0.06) !important;
+  margin-top: 0.55rem !important;
+  padding-top: 0.45rem !important;
+}
+
+.vente-workspace--softui .vente-results-empty {
+  color: #94a3b8 !important;
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2rem 1rem !important;
+}
+
+.vente-workspace--softui .vente-pos-line {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+  padding: 0.95rem 1.1rem !important;
+}
+
+.vente-workspace--softui .vente-pos-line-h {
+  color: #0f172a !important;
+  font-size: 0.95rem !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  letter-spacing: -0.02em !important;
+  border: none !important;
+  margin: 0 0 0.75rem !important;
+  padding: 0 !important;
+}
+
+.vente-workspace--softui .vente-pos-line-hint {
+  color: #94a3b8 !important;
+}
+
+
+.vente-workspace--softui .vente-pos-side {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.85rem !important;
+  min-height: 0 !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04) !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-height: 280px !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-top {
+  padding: 0.95rem 1.05rem 0.65rem !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.vente-workspace--softui .vente-pos-ticket-h {
+  margin: 0 !important;
+  color: #0f172a !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  text-transform: none !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-head {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.4fr) 0.7fr 0.9fr 0.9fr 1.75rem !important;
+  gap: 0.35rem !important;
+  padding: 0.55rem 1.05rem !important;
+  color: #94a3b8 !important;
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
+  background: #f8fafc !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06) !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-body {
+  flex: 1 1 auto !important;
+  overflow: auto !important;
+  background: #ffffff !important;
+  padding: 0.25rem 0 !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-empty {
+  color: #94a3b8 !important;
+  padding: 1.5rem 1.05rem !important;
+  text-align: center;
+}
+
+.vente-workspace--softui .vente-pos-ticket-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 1.75rem;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.15rem 0.55rem 0.15rem 1.05rem;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.04);
+}
+
+.vente-workspace--softui .vente-pos-ticket-line {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.4fr) 0.7fr 0.9fr 0.9fr !important;
+  gap: 0.35rem !important;
+  align-items: center !important;
+  background: transparent !important;
+  padding: 0.45rem 0 !important;
+  border: none !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-cell--name {
+  color: #0f172a !important;
+  font-weight: 600 !important;
+  font-size: 0.8125rem !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-cell--sum {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+  text-align: right !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-inp {
+  width: 100%;
+  min-height: 2rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 0.25rem 0.4rem;
+  font-size: 0.8125rem;
+  color: #0f172a;
+}
+
+.vente-workspace--softui .vente-pos-ticket-rm-btn {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 8px;
+  border: 1px solid #fee2e2;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.vente-workspace--softui .vente-pos-ticket-rm-btn:hover {
+  background: #fee2e2;
+}
+
+.vente-workspace--softui .vente-pos-ticket-foot--soft,
+.vente-workspace--softui .vente-pos-ticket-foot {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 0.75rem !important;
+  padding: 0.95rem 1.05rem !important;
+  background: #f8fafc !important;
+  border-top: 1px solid rgba(15, 23, 42, 0.08) !important;
+  color: #0f172a !important;
+  font-weight: 600 !important;
+}
+
+.vente-workspace--softui .vente-pos-ticket-foot-amt {
+  font-size: 1.2rem !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.03em !important;
+  color: #0f172a !important;
+}
+
+
+.vente-workspace--softui .vente-pos-pay {
+  background: #ffffff !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04) !important;
+  padding: 1rem 1.05rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.65rem !important;
+}
+
+.vente-workspace--softui .vente-pos-pay-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.vente-workspace--softui .vente-pos-pay-btn,
+.vente-workspace--softui #btn_validate_vente {
+  appearance: none;
+  width: 100%;
+  min-height: 3.1rem;
+  margin-top: 0.35rem;
+  border: none !important;
+  border-radius: 12px !important;
+  background: #16a34a !important;
+  color: #ffffff !important;
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(22, 163, 74, 0.28) !important;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.vente-workspace--softui .vente-pos-pay-btn:hover:not(:disabled),
+.vente-workspace--softui #btn_validate_vente:hover:not(:disabled) {
+  background: #15803d !important;
+  transform: translateY(-1px);
+}
+
+.vente-workspace--softui .vente-pos-pay-btn:disabled,
+.vente-workspace--softui #btn_validate_vente:disabled {
+  background: #94a3b8 !important;
+  box-shadow: none !important;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 980px) {
+  .vente-workspace--softui .vente-pos-body {
+    grid-template-columns: 1fr !important;
+  }
+
+  .vente-workspace--softui .vente-pos-side {
+    order: 0;
+  }
+
+  .page-vente .vente-workspace.vente-workspace--softui,
+  .page-vente .vente-workspace.vente-workspace--posref.vente-workspace--softui {
+    min-height: 0 !important;
+    gap: 0.65rem !important;
+  }
+
+  .vente-workspace--softui .vente-pos-strip--softui {
+    flex-wrap: wrap !important;
+    gap: 0.65rem !important;
+    padding: 0.7rem 0.85rem !important;
+  }
+
+  .vente-workspace--softui .vente-pos-tiles.vente-results-body.vente-results-body--grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)) !important;
+  }
+}
+
+
+html[data-theme="dark"] body.page-vente.page-layout-sidebar .app-main {
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-strip--softui,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-search-panel,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-line,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-pay {
+  background: var(--panel) !important;
+  border-color: var(--border) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-heading,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-h,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-line-h,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile-name,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-cell--name,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-cell--sum,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-foot,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-foot-amt {
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .vente-workspace--softui .vente-tile,
+html[data-theme="dark"] .vente-workspace--softui button.vente-tile,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c0,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c1,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c2,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c3,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c4,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c5,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c6,
+html[data-theme="dark"] .vente-workspace--softui .vente-tile--c7 {
+  background: var(--surface-2) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-search-main,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-input,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-select,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-inp {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--input-fg) !important;
+}
+
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-head,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-foot--soft,
+html[data-theme="dark"] .vente-workspace--softui .vente-pos-ticket-foot {
+  background: var(--surface-2) !important;
+  border-color: var(--border) !important;
+}
+
+html[data-theme="dark"] .site-header,
+html[data-theme="dark"] .site-header.site-header--in-sidebar-layout {
+  background: var(--header-bg) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+html[data-theme="dark"] .site-header-search input[type="search"] {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--input-fg) !important;
+}
+
+html[data-theme="dark"] .site-header-user-name {
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .site-header-user-role,
+html[data-theme="dark"] .site-header-datetime {
+  color: var(--muted) !important;
+}
+
+html[data-theme="dark"] .site-header-pv {
+  background: var(--vente-topbar-pv-bg) !important;
+  border-color: var(--vente-topbar-pv-border) !important;
+  color: var(--vente-topbar-pv-fg) !important;
+}
+
+html[data-theme="dark"] .site-header-pv-name {
+  color: var(--vente-topbar-pv-fg) !important;
+}
+
+html[data-theme="dark"] .site-header-pv-code {
+  background: var(--bg) !important;
+  border-color: var(--vente-topbar-pv-border) !important;
+  color: var(--link) !important;
+}
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .users-page .users-card,
+html[data-theme="dark"] .products-catalog,
+html[data-theme="dark"] .card.products-catalog,
+html[data-theme="dark"] .admin-content .card,
+html[data-theme="dark"] .page-toolbar,
+html[data-theme="dark"] .data-table-wrap,
+html[data-theme="dark"] .admin-dash-head {
+  background: var(--panel) !important;
+  border-color: var(--border) !important;
+  box-shadow: var(--shadow) !important;
+}
+
+html[data-theme="dark"] .admin-topbar {
+  background: var(--bg) !important;
+  border-bottom-color: var(--border) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .admin-topbar-title {
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .admin-kpi-tile,
+html[data-theme="dark"] .admin-user-card {
+  background: var(--panel) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .admin-user-card:hover {
+  background: var(--surface-2) !important;
+}
+
+html[data-theme="dark"] .admin-user-meta strong,
+html[data-theme="dark"] .admin-user-meta span {
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .admin-user-meta small {
+  color: var(--muted) !important;
+}
+
+html[data-theme="dark"] .btn-secondary,
+html[data-theme="dark"] .btn-vente-grey {
+  background: var(--surface-2) !important;
+  border-color: var(--border-strong) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="dark"] .card h2,
+html[data-theme="dark"] .users-page .users-card h2,
+html[data-theme="dark"] .admin-content .card h2 {
+  color: var(--card-h2) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+
+.menu-home-tile-ico,
+.app-home-tile .app-home-tile-mark,
+.vente-pos-menu-avatar {
+  background: linear-gradient(145deg, #3b82f6, #2563eb) !important;
+}
+
+.site-header-nav.nav-links.app-nav a.is-active,
+.nav-links.app-nav.site-header-nav a.is-active {
+  color: #2563eb !important;
+}
+
+.app-sidebar-nav a.is-active .app-sidebar-nav-ico,
+.vente-pos-menu-item.is-active {
+  color: inherit;
+}
+

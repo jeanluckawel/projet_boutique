@@ -1,0 +1,478 @@
+
+html {
+  color-scheme: light;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 28px rgba(15, 23, 42, 0.08);
+
+  --bg: #f3f5f9;
+  --text: #0f172a;
+  --muted: #64748b;
+  --gold: #b45309;
+  --cyan: #2563eb;
+  --danger: #dc2626;
+  --ok: #16a34a;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-soft: rgba(37, 99, 235, 0.12);
+
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --panel: #ffffff;
+  --panel2: #ffffff;
+
+  --border: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.12);
+
+  --link: #2563eb;
+  --link-hover: #1d4ed8;
+
+  --input-bg: #ffffff;
+  --input-fg: #0f172a;
+  --input-border: #dbe1ea;
+  --focus-ring: rgba(37, 99, 235, 0.18);
+
+  --header-bg: #ffffff;
+  --header-title: #0f172a;
+  --header-sub: #64748b;
+  --header-accent: linear-gradient(90deg, #2563eb 0%, #3b82f6 55%, #1d4ed8 100%);
+  --header-accent-side: #2563eb;
+  --header-shadow: 0 1px 0 rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04);
+  --header-nav-bg: #f8fafc;
+  --header-nav-border: rgba(15, 23, 42, 0.08);
+
+  --nav-fg: #334155;
+  --nav-hover-bg: rgba(37, 99, 235, 0.08);
+  --nav-hover-fg: #2563eb;
+  --nav-highlight-bg: rgba(37, 99, 235, 0.12);
+  --nav-highlight-fg: #1d4ed8;
+  --nav-highlight-border: rgba(37, 99, 235, 0.28);
+  --nav-top-border: rgba(15, 23, 42, 0.08);
+  --nav-top-bg: #f8fafc;
+
+  --sidebar-bg: #0b1b33;
+  --sidebar-border: transparent;
+  --sidebar-brand: #ffffff;
+  --sidebar-link: rgba(226, 232, 240, 0.78);
+  --sidebar-link-hover-bg: rgba(255, 255, 255, 0.06);
+  --sidebar-link-active-bg: #2563eb;
+  --sidebar-admin-fg: #94a3b8;
+  --sidebar-admin-bg: rgba(255, 255, 255, 0.04);
+  --sidebar-admin-border: rgba(255, 255, 255, 0.1);
+  --sidebar-foot-border: rgba(255, 255, 255, 0.08);
+  --sidebar-quick: #94a3b8;
+  --sidebar-avatar-bg: #1e3a5f;
+  --sidebar-avatar-fg: #f8fafc;
+  --sidebar-avatar-border: #334155;
+  --sidebar-profile-name: #e2e8f0;
+  --sidebar-profile-muted: #94a3b8;
+  --sidebar-logout: #94a3b8;
+  --sidebar-logout-hover: #f87171;
+
+  --card-h2: #0f172a;
+  --card-heading-border: rgba(15, 23, 42, 0.08);
+  --card-lead-strong: #0f172a;
+
+  --table-wrap-bg: #ffffff;
+  --table-wrap-border: rgba(15, 23, 42, 0.08);
+  --table-wrap-accent-top: transparent;
+  --table-cell-border: rgba(15, 23, 42, 0.06);
+  --table-header-bg: #ffffff;
+  --table-header-fg: #64748b;
+  --table-body-fg: #0f172a;
+  --table-row-border: rgba(15, 23, 42, 0.06);
+  --table-row-odd: #ffffff;
+  --table-stripe: #ffffff;
+  --table-hover-odd: #f8fafc;
+  --table-hover-even: #f8fafc;
+  --table-hover: #f8fafc;
+  --table-total-bg: #f8fafc;
+
+  --user-name: #0f172a;
+  --user-role-bg: rgba(15, 23, 42, 0.06);
+  --logout-fg: #334155;
+  --logout-bg: rgba(15, 23, 42, 0.05);
+  --logout-border: rgba(15, 23, 42, 0.1);
+
+  --msg-ok-bg: rgba(22, 163, 74, 0.12);
+  --msg-ok-border: rgba(22, 163, 74, 0.28);
+  --msg-err-bg: rgba(220, 38, 38, 0.1);
+  --msg-err-border: rgba(220, 38, 38, 0.28);
+
+  --menu-tile-surface: #ffffff;
+  --menu-tile-border: rgba(15, 23, 42, 0.08);
+  --menu-tile-hover-ring: rgba(37, 99, 235, 0.18);
+  --menu-tile-accent: #2563eb;
+  --menu-tile-hover-border: rgba(37, 99, 235, 0.32);
+
+  --tile-clients: #0369a1;
+  --tile-produits: #c2410c;
+  --tile-vente: #16a34a;
+  --tile-creances: #b45309;
+  --tile-depenses: #0f766e;
+  --tile-admin: #475569;
+
+  --theme-toggle-bg: #f8fafc;
+  --theme-toggle-fg: #475569;
+  --theme-toggle-border: #e2e8f0;
+
+  --vente-workspace-bg: #f3f5f9;
+  --vente-card-bg: #ffffff;
+  --vente-card-border: rgba(15, 23, 42, 0.08);
+  --vente-card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 6px 18px rgba(15, 23, 42, 0.04);
+  --vente-dialog-bg: #ffffff;
+  --vente-dialog-border: rgba(15, 23, 42, 0.1);
+
+  --vente-topbar-bg: #ffffff;
+  --vente-topbar-border: rgba(15, 23, 42, 0.08);
+  --vente-topbar-title: #0f172a;
+  --vente-topbar-kicker: #64748b;
+  --vente-topbar-date: #64748b;
+  --vente-topbar-line: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.25), transparent);
+  --vente-topbar-meta: #64748b;
+  --vente-topbar-user: #334155;
+  --vente-topbar-out-fg: #334155;
+  --vente-topbar-out-bg: #f8fafc;
+  --vente-topbar-out-border: #e2e8f0;
+  --vente-topbar-out-hover-bg: #f1f5f9;
+  --vente-topbar-pv-bg: rgba(37, 99, 235, 0.1);
+  --vente-topbar-pv-border: rgba(37, 99, 235, 0.22);
+  --vente-topbar-pv-fg: #1d4ed8;
+  --vente-topbar-nav-border: rgba(15, 23, 42, 0.08);
+  --vente-topbar-nav-link: #475569;
+  --vente-topbar-nav-hover-fg: #0f172a;
+  --vente-topbar-nav-hover-bg: #f8fafc;
+  --vente-topbar-nav-active-fg: #1d4ed8;
+  --vente-topbar-nav-active-bg: rgba(37, 99, 235, 0.1);
+  --vente-topbar-nav-active-border: rgba(37, 99, 235, 0.28);
+  --vente-topbar-reset: #94a3b8;
+
+  --vente-panel-bg: #ffffff;
+  --vente-panel-border: rgba(15, 23, 42, 0.08);
+  --vente-heading: #0f172a;
+  --vente-heading-border: rgba(15, 23, 42, 0.08);
+  --vente-results-head-bg: #f8fafc;
+  --vente-results-head-border: rgba(15, 23, 42, 0.08);
+  --vente-results-body-bg: #ffffff;
+  --vente-results-body-border: rgba(15, 23, 42, 0.08);
+  --vente-th-fg: #64748b;
+  --vente-row-fg: #0f172a;
+  --vente-row-border: rgba(15, 23, 42, 0.06);
+  --vente-row-hover: rgba(37, 99, 235, 0.06);
+  --vente-row-selected: rgba(37, 99, 235, 0.12);
+  --vente-scrollbar: rgba(37, 99, 235, 0.35);
+  --vente-td-gold: #2563eb;
+  --vente-cart-stripe: rgba(15, 23, 42, 0.03);
+  --vente-cart-footer-bg: #f8fafc;
+  --vente-cart-footer-border: rgba(15, 23, 42, 0.08);
+  --vente-total-label: #64748b;
+  --vente-total-box-bg: #f8fafc;
+  --vente-total-box-fg: #0f172a;
+  --vente-total-box-border: rgba(15, 23, 42, 0.1);
+  --vente-field-label: #64748b;
+  --vente-actions-border: rgba(15, 23, 42, 0.08);
+  --vente-grey-btn-bg: #f8fafc;
+  --vente-grey-btn-fg: #334155;
+  --vente-grey-btn-border: #e2e8f0;
+  --vente-options-inner-bg: #f8fafc;
+  --vente-options-inner-border: rgba(15, 23, 42, 0.08);
+  --vente-input-bg: #f8fafc;
+  --vente-input-fg: #0f172a;
+  --vente-input-border: #e2e8f0;
+  --vente-focus-border: rgba(37, 99, 235, 0.55);
+  --vente-focus-ring: rgba(37, 99, 235, 0.14);
+  --vente-linked-bg: rgba(37, 99, 235, 0.08);
+  --vente-linked-border: rgba(37, 99, 235, 0.22);
+
+  --admin-bg-page: #f3f5f9;
+
+  --btn-radius: 10px;
+  --btn-font-weight: 600;
+  --btn-letter: 0.01em;
+  --btn-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --btn-shadow-hover: 0 4px 12px rgba(15, 23, 42, 0.1);
+  --btn-primary-bg: #2563eb;
+  --btn-primary-bg-hover: #1d4ed8;
+  --btn-primary-fg: #ffffff;
+  --btn-primary-border: #2563eb;
+  --btn-success-bg: #16a34a;
+  --btn-success-bg-hover: #15803d;
+  --btn-success-fg: #ffffff;
+  --btn-success-border: #16a34a;
+  --btn-danger-bg: #dc2626;
+  --btn-danger-bg-hover: #b91c1c;
+  --btn-danger-fg: #ffffff;
+  --btn-danger-border: #dc2626;
+  --btn-secondary-bg: #ffffff;
+  --btn-secondary-bg-hover: #f8fafc;
+  --btn-secondary-fg: #0f172a;
+  --btn-secondary-border: #dbe1ea;
+  --btn-ghost-bg: transparent;
+  --btn-ghost-bg-hover: rgba(15, 23, 42, 0.05);
+  --btn-ghost-fg: #475569;
+  --btn-ghost-border: rgba(15, 23, 42, 0.12);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.04), 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 1px 0 rgba(255, 255, 255, 0.05), 0 14px 40px rgba(0, 0, 0, 0.45);
+
+  --bg: #0f172a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --gold: #fbbf24;
+  --cyan: #60a5fa;
+  --danger: #f87171;
+  --ok: #4ade80;
+  --primary: #3b82f6;
+  --primary-hover: #60a5fa;
+  --primary-soft: rgba(59, 130, 246, 0.2);
+
+  --surface: #1e293b;
+  --surface-2: #243447;
+  --panel: #1e293b;
+  --panel2: #243447;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  --link: #60a5fa;
+  --link-hover: #93c5fd;
+
+  --input-bg: #152033;
+  --input-fg: #f1f5f9;
+  --input-border: rgba(255, 255, 255, 0.12);
+  --focus-ring: rgba(59, 130, 246, 0.32);
+
+  --header-bg: #1e293b;
+  --header-title: #f8fafc;
+  --header-sub: #94a3b8;
+  --header-accent: linear-gradient(90deg, #3b82f6 0%, #60a5fa 55%, #38bdf8 100%);
+  --header-accent-side: #3b82f6;
+  --header-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 8px 24px rgba(0, 0, 0, 0.28);
+  --header-nav-bg: rgba(15, 23, 42, 0.45);
+  --header-nav-border: rgba(255, 255, 255, 0.08);
+
+  --nav-fg: #cbd5e1;
+  --nav-hover-bg: rgba(59, 130, 246, 0.14);
+  --nav-hover-fg: #eff6ff;
+  --nav-highlight-bg: rgba(59, 130, 246, 0.2);
+  --nav-highlight-fg: #dbeafe;
+  --nav-highlight-border: rgba(59, 130, 246, 0.4);
+  --nav-top-border: rgba(255, 255, 255, 0.08);
+  --nav-top-bg: rgba(15, 23, 42, 0.45);
+
+  --sidebar-bg: #0b1628;
+  --sidebar-border: rgba(255, 255, 255, 0.06);
+  --sidebar-brand: #ffffff;
+  --sidebar-link: rgba(226, 232, 240, 0.82);
+  --sidebar-link-hover-bg: rgba(255, 255, 255, 0.08);
+  --sidebar-link-active-bg: #3b82f6;
+  --sidebar-admin-fg: rgba(255, 255, 255, 0.68);
+  --sidebar-admin-bg: rgba(255, 255, 255, 0.05);
+  --sidebar-admin-border: rgba(255, 255, 255, 0.1);
+  --sidebar-foot-border: rgba(255, 255, 255, 0.08);
+  --sidebar-quick: rgba(255, 255, 255, 0.52);
+  --sidebar-avatar-bg: #1e3a5f;
+  --sidebar-avatar-fg: #f8fafc;
+  --sidebar-avatar-border: rgba(255, 255, 255, 0.14);
+  --sidebar-profile-name: #f8fafc;
+  --sidebar-profile-muted: rgba(255, 255, 255, 0.52);
+  --sidebar-logout: rgba(255, 255, 255, 0.58);
+  --sidebar-logout-hover: #f87171;
+
+  --card-h2: #f1f5f9;
+  --card-heading-border: rgba(255, 255, 255, 0.08);
+  --card-lead-strong: #e2e8f0;
+
+  --table-wrap-bg: #1e293b;
+  --table-wrap-border: rgba(255, 255, 255, 0.1);
+  --table-wrap-accent-top: transparent;
+  --table-cell-border: rgba(255, 255, 255, 0.07);
+  --table-header-bg: #243447;
+  --table-header-fg: #94a3b8;
+  --table-body-fg: #f1f5f9;
+  --table-row-border: rgba(255, 255, 255, 0.06);
+  --table-row-odd: #1e293b;
+  --table-stripe: #1a2740;
+  --table-hover-odd: rgba(59, 130, 246, 0.1);
+  --table-hover-even: rgba(59, 130, 246, 0.12);
+  --table-hover: rgba(59, 130, 246, 0.1);
+  --table-total-bg: #243447;
+
+  --user-name: #f1f5f9;
+  --user-role-bg: rgba(255, 255, 255, 0.07);
+  --logout-fg: #cbd5e1;
+  --logout-bg: rgba(255, 255, 255, 0.06);
+  --logout-border: rgba(255, 255, 255, 0.12);
+
+  --msg-ok-bg: rgba(74, 222, 128, 0.14);
+  --msg-ok-border: rgba(74, 222, 128, 0.32);
+  --msg-err-bg: rgba(248, 113, 113, 0.14);
+  --msg-err-border: rgba(248, 113, 113, 0.32);
+
+  --menu-tile-surface: #243447;
+  --menu-tile-border: rgba(255, 255, 255, 0.1);
+  --menu-tile-hover-ring: rgba(59, 130, 246, 0.28);
+  --menu-tile-accent: #3b82f6;
+  --menu-tile-hover-border: rgba(59, 130, 246, 0.4);
+
+  --tile-clients: #38bdf8;
+  --tile-produits: #fb923c;
+  --tile-vente: #4ade80;
+  --tile-creances: #fbbf24;
+  --tile-depenses: #2dd4bf;
+  --tile-admin: #94a3b8;
+
+  --theme-toggle-bg: rgba(255, 255, 255, 0.07);
+  --theme-toggle-fg: #e2e8f0;
+  --theme-toggle-border: rgba(255, 255, 255, 0.14);
+
+  --vente-workspace-bg: #0f172a;
+  --vente-card-bg: #1e293b;
+  --vente-card-border: rgba(255, 255, 255, 0.1);
+  --vente-card-shadow: 0 1px 0 rgba(255, 255, 255, 0.04), 0 10px 28px rgba(0, 0, 0, 0.38);
+  --vente-dialog-bg: #1e293b;
+  --vente-dialog-border: rgba(255, 255, 255, 0.12);
+
+  --vente-topbar-bg: #1e293b;
+  --vente-topbar-border: rgba(255, 255, 255, 0.08);
+  --vente-topbar-title: #f8fafc;
+  --vente-topbar-kicker: #94a3b8;
+  --vente-topbar-date: #94a3b8;
+  --vente-topbar-line: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.4), transparent);
+  --vente-topbar-meta: #94a3b8;
+  --vente-topbar-user: #e2e8f0;
+  --vente-topbar-out-fg: #f1f5f9;
+  --vente-topbar-out-bg: rgba(255, 255, 255, 0.07);
+  --vente-topbar-out-border: rgba(255, 255, 255, 0.12);
+  --vente-topbar-out-hover-bg: rgba(255, 255, 255, 0.12);
+  --vente-topbar-pv-bg: rgba(59, 130, 246, 0.18);
+  --vente-topbar-pv-border: rgba(59, 130, 246, 0.35);
+  --vente-topbar-pv-fg: #bfdbfe;
+  --vente-topbar-nav-border: rgba(255, 255, 255, 0.08);
+  --vente-topbar-nav-link: #cbd5e1;
+  --vente-topbar-nav-hover-fg: #f8fafc;
+  --vente-topbar-nav-hover-bg: rgba(255, 255, 255, 0.08);
+  --vente-topbar-nav-active-fg: #dbeafe;
+  --vente-topbar-nav-active-bg: rgba(59, 130, 246, 0.22);
+  --vente-topbar-nav-active-border: rgba(59, 130, 246, 0.4);
+  --vente-topbar-reset: #64748b;
+
+  --vente-panel-bg: #1e293b;
+  --vente-panel-border: rgba(255, 255, 255, 0.1);
+  --vente-heading: #f1f5f9;
+  --vente-heading-border: rgba(255, 255, 255, 0.1);
+  --vente-results-head-bg: #243447;
+  --vente-results-head-border: rgba(255, 255, 255, 0.08);
+  --vente-results-body-bg: #1e293b;
+  --vente-results-body-border: rgba(255, 255, 255, 0.08);
+  --vente-th-fg: #94a3b8;
+  --vente-row-fg: #f1f5f9;
+  --vente-row-border: rgba(255, 255, 255, 0.06);
+  --vente-row-hover: rgba(59, 130, 246, 0.12);
+  --vente-row-selected: rgba(59, 130, 246, 0.2);
+  --vente-scrollbar: rgba(59, 130, 246, 0.45);
+  --vente-td-gold: #60a5fa;
+  --vente-cart-stripe: rgba(255, 255, 255, 0.035);
+  --vente-cart-footer-bg: #243447;
+  --vente-cart-footer-border: rgba(255, 255, 255, 0.1);
+  --vente-total-label: #94a3b8;
+  --vente-total-box-bg: #152033;
+  --vente-total-box-fg: #f8fafc;
+  --vente-total-box-border: rgba(255, 255, 255, 0.12);
+  --vente-field-label: #94a3b8;
+  --vente-actions-border: rgba(255, 255, 255, 0.1);
+  --vente-grey-btn-bg: #243447;
+  --vente-grey-btn-fg: #f1f5f9;
+  --vente-grey-btn-border: rgba(255, 255, 255, 0.14);
+  --vente-options-inner-bg: #243447;
+  --vente-options-inner-border: rgba(255, 255, 255, 0.1);
+  --vente-input-bg: #152033;
+  --vente-input-fg: #f1f5f9;
+  --vente-input-border: rgba(255, 255, 255, 0.14);
+  --vente-focus-border: rgba(59, 130, 246, 0.6);
+  --vente-focus-ring: rgba(59, 130, 246, 0.22);
+  --vente-linked-bg: rgba(59, 130, 246, 0.14);
+  --vente-linked-border: rgba(59, 130, 246, 0.32);
+
+  --admin-bg-page: #0f172a;
+
+  --btn-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --btn-shadow-hover: 0 4px 14px rgba(0, 0, 0, 0.45);
+  --btn-primary-bg: #3b82f6;
+  --btn-primary-bg-hover: #60a5fa;
+  --btn-primary-fg: #ffffff;
+  --btn-primary-border: #3b82f6;
+  --btn-success-bg: #22c55e;
+  --btn-success-bg-hover: #4ade80;
+  --btn-success-fg: #052e16;
+  --btn-success-border: #22c55e;
+  --btn-danger-bg: #ef4444;
+  --btn-danger-bg-hover: #f87171;
+  --btn-danger-fg: #fff;
+  --btn-danger-border: #ef4444;
+  --btn-secondary-bg: #243447;
+  --btn-secondary-bg-hover: #2f4258;
+  --btn-secondary-fg: #f1f5f9;
+  --btn-secondary-border: rgba(255, 255, 255, 0.16);
+  --btn-ghost-bg: transparent;
+  --btn-ghost-bg-hover: rgba(255, 255, 255, 0.07);
+  --btn-ghost-fg: #cbd5e1;
+  --btn-ghost-border: rgba(255, 255, 255, 0.14);
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body.app-shell {
+  background: var(--bg);
+}
+
+html[data-theme="dark"] body.app-shell {
+  background:
+    radial-gradient(ellipse 90% 55% at 12% -10%, rgba(59, 130, 246, 0.14), transparent 52%),
+    radial-gradient(ellipse 70% 45% at 100% 0%, rgba(14, 165, 233, 0.08), transparent 48%),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgba(37, 99, 235, 0.07), transparent 50%),
+    var(--bg);
+}
+
+a {
+  color: var(--link);
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+::selection {
+  background: #bfdbfe;
+  color: #0f172a;
+}
+
+html[data-theme="dark"] ::selection {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .admin-topbar-shop::selection {
+  -webkit-text-fill-color: #ffffff;
+  color: #ffffff;
+  background: #2563eb;
+}
