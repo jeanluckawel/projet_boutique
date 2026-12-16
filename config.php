@@ -4,9 +4,9 @@ declare(strict_types=1);
 define('APP_ENV', 'local');
 
 define('DB_HOST', '127.0.0.1');
-define('DB_NAME', 'nexshop');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_NAME', 'nexswzdh_nexshop');
+define('DB_USER', 'nexswzdh_nexswzdh');
+define('DB_PASS', 'gEFdJb]j7,G8a+8h');
 define('DB_CHARSET', 'utf8mb4');
 
 define('APP_NAME', 'NexShop');
